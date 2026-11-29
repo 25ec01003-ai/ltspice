@@ -1,0 +1,25 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\EDA LAB\LTspice EDA\65nm_char.net
+Start Time: Mon Oct 12 17:22:38 2026
+Options:ALLOW_AMBIGUOUS_MODELS
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+C:\EDA LAB\LTspice EDA\65nm_char.net(3): Missing value, assuming 0V @ DC.
+
+Vg N002 0
+^^^^^^^^^
+.step vds=0.05
+.step vds=1.1
+Total elapsed time: 0.297 seconds.
+
+Files loaded:
+C:\EDA LAB\LTspice EDA\65nm_char.net
+C:\Users\Lenovo\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\EDA LAB\LTspice EDA\65nm_bulk_organized.pm
+
+C:\EDA LAB\LTspice EDA\65nm_char.net(12): Voltage not found.
+.meas DC Vtcc FIND V(g) WHEN Id(M1)=1.54u
+                   ^^^^
